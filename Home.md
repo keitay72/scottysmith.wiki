@@ -7,3 +7,5 @@ Welcome to the scottysmith wiki!
 [Backend Routes](https://github.com/keitay72/scottysmith/wiki/Backend-Routes)
 
 [Frontend Routes](https://github.com/keitay72/scottysmith/wiki/Frontend-Routes)
+
+[ReadMe](https://github.com/keitay72/scottysmith/wiki/ReadMe)
