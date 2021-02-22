@@ -10,7 +10,7 @@
 | `createdAt`      | `date`    | `not null`                 |
 | `updatedAt`      | `date`    | `not null`                 |
 
-### `Portfolio`
+### `Stock`
 | column name | data type | details                    |
 | :---:       |   :---:   |                      :---: |
 | `id`        | `integer` | `not null`, `primary key`  |
@@ -18,7 +18,7 @@
 | `symbol`    | `varChar` | `not null`, `unique: true` |
 | `shares`    | `integer` | `not null`                 |
 | `equity`    | `integer` | `not null`                 |
-| `price`     | `integer` | `not null`                 |
+| `buy_price` | `integer` | `not null`                 |
 | `userId`    | `integer` | `not null`, `foreign key`  |
 | `createdAt` | `date`    | `not null`                 |
 | `updatedAt` | `date`    | `not null`                 |
